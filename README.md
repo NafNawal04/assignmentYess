@@ -1,64 +1,58 @@
 # AssignmentYess
 
-Proofreading, feedback & research-help ordering site with **Pip** the robot helper.
+**A little robot helper: your assignments, handled together.**
 
-```
-docs/        -> the website (static HTML/CSS/JS), served by GitHub Pages
-backend/     -> FastAPI API that saves orders + files to Supabase
-render.yaml  -> one-click deploy of the API on Render (free tier)
-```
+Meet **Pip**, the AssignmentYess helper. Upload your own draft, brief and class materials, and our helpers proofread your work, check it against your brief and send you a clear feedback report. You never pay in advance.
 
-## 1. Run locally
-```bash
-python -m venv .venv
-.venv\Scripts\activate            # Windows  (macOS/Linux: source .venv/bin/activate)
-pip install -r backend/requirements.txt
-cd backend
-uvicorn main:app --reload --port 8000
-```
-Open http://localhost:8000. Without Supabase keys, submitting a form shows an "Oops, server not configured" popup. That's expected.
+## Services
 
-## 2. Set up Supabase (free)
-1. Create a project at https://supabase.com.
-2. **SQL Editor → New query** → paste `backend/schema.sql` → **Run**. This creates the `orders` table and a private `order-files` storage bucket.
-3. **Project Settings → API**: copy the *Project URL* and the *service_role* key.
-4. Copy `backend/.env.example` to `backend/.env` and paste them in. **Never commit `.env`** (it's in `.gitignore`).
+| Service | Price | What you get |
+|---|---|---|
+| **Assignment proofreading & feedback** | $10 | Grammar, spelling and academic tone · referencing style check (APA, Harvard, IEEE…) · structure, flow and word count · a check against your brief and rubric · a written feedback report with suggestions |
+| **Academic websites & apps help** | $25 | Code review and debugging · a requirement-by-requirement checklist · fix suggestions you can learn from |
+| **Thesis & research help** | $25 | Research direction and sources · chapter-by-chapter feedback · a methodology and argument check from an experienced academic author |
 
-## 3. Put it on GitHub + GitHub Pages
-```bash
-git init && git add . && git commit -m "AssignmentYess site"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/assignmentyess.git
-git push -u origin main
-```
-On GitHub, go to **Settings → Pages → Source: Deploy from a branch → `main` / `/docs`**. The site appears at `https://YOUR-USERNAME.github.io/assignmentyess/`.
+## How to use it
 
-> GitHub Pages only hosts static files. It can't run Python, so the FastAPI backend needs its own host (step 4). Until then the site runs in **demo mode**: everything animates, but nothing is saved.
+1. **Pick a service** in the *Drop your work* section.
+2. **Drop your files** (draft, brief, rubric, class materials) into the upload box, or click it to browse.
+   PDF, Word, PowerPoint, text, images and ZIP files are accepted, up to 20 MB each and 10 files per order.
+3. **Add your WhatsApp number** (choose your country code) and your **deadline**, plus any notes, such as your referencing style or word count.
+4. **Tap Submit.** You'll get an **order code** (like `AY-7K2QXM`). Keep it safe.
+5. **We verify on WhatsApp.** A helper messages you to confirm the scope and deadline.
+6. **Your helper gets to work**, reviewing your work and writing feedback and suggestions.
+7. **See a preview.** When it's ready, you'll see a short preview of our work and feedback report.
+8. **Pay now & download.** Happy with it? Tap **Pay now**. Once payment is complete, download your full report.
 
-## 4. Deploy the API (Render, free)
-1. https://render.com → **New → Blueprint** → pick your repo. Render reads `render.yaml`.
-2. Fill in the env vars: `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `ALLOWED_ORIGINS=https://YOUR-USERNAME.github.io`, and optionally `PAYMENT_LINK` (your payment page).
-3. Once it's live, put its URL (e.g. `https://assignmentyess-api.onrender.com`) into `docs/js/config.js` → `API_BASE`. Also set `BUSINESS_WHATSAPP`. Commit and push.
+> **Notice:** we will never ask for an advance payment. If you're not happy with the preview, you don't pay.
 
-Free Render services sleep when idle, so the first upload after a quiet spell can take ~30 s.
+## Track your order
 
-## 5. Admin dashboard (/admin)
-Add `ADMIN_PASSWORD=some-long-password` to `backend/.env` (and to Render's env vars), then restart the server.
+Go to **Track order**, then enter your order code and the **last 4 digits** of your WhatsApp number. You'll see:
 
-- Local: http://localhost:8000/admin/
-- Live: `https://YOUR-USERNAME.github.io/assignmentyess/admin/`
+**Received → Verified → In progress → Preview ready → Paid → Completed**
 
-From the dashboard you can:
-- see stat tiles: New, In progress, Due in 24h, Overdue, Awaiting payment, Earned (click a tile to filter)
-- watch a live countdown to each deadline (green > 3 days, amber < 3 days, red < 24 h or overdue)
-- message students on WhatsApp in one click
-- change an order's status
-- open the student's files
-- upload the **preview** (moves the order to "Preview sent") and the **full report** (students can download it once you mark the order Paid or Completed)
+along with buttons to **view the preview**, **pay now** and **download the full report** when each one is available.
 
-The list refreshes every 60 s and a popup tells you when new orders arrive. Logins last 12 h, and 5 wrong passwords lock that IP out for 10 minutes.
+## Website features
 
-## Customise
-- Prices: `SERVICES` in `backend/main.py` and `docs/js/app.js`, plus the `$` stickers in `docs/index.html`.
-- Colours and fonts: the top of `docs/css/styles.css`.
-- Pip poses: `docs/js/pip.js` (`idle, hello, thinking, celebrate, oops, sleeping, pointing, love`).
+- Pip, an animated robot mascot who waves, thinks, celebrates and follows your cursor with his eyes
+- Drag-and-drop upload boxes with file chips you can remove
+- Live popups for every step: *Done*, *Wait* and *Oops*
+- Upload progress on the submit button, plus a celebration with your order code when it's sent
+- A five-step "How it works" timeline that fills in as you scroll
+- An order tracker with a live progress bar
+- A floating Pip who gives tips when tapped
+- An FAQ section
+- Works on phones, tablets and desktops, and respects your device's "reduce motion" setting
+
+## FAQ
+
+**Do you write my assignment for me?**
+No. Pip is an assignment *helper*. You send your own draft, and we proofread it, check it against your brief, and send feedback and suggestions. The work stays yours.
+
+**Is proofreading allowed by my university?**
+Most universities allow proofreading and feedback, but rules differ. Please check your institution's academic integrity or proofreading policy first.
+
+**How quickly will someone contact me?**
+Usually within a few hours on WhatsApp. Make sure your number has the right country code.
