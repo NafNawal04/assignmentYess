@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AssignmentYess · Assignment, Website and Thesis help</title>
+  <meta name="description" content="Upload your own draft and brief. Pip's helpers proofread, check it against your brief and send you a feedback report. No advance payment — pay only after you see the preview." />
+  <meta name="theme-color" content="#F03B34" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#home" aria-label="AssignmentYess home">
+      <span class="brand__pip" data-pip="idle" data-label="Pip logo"></span>
+      <span class="brand__word">Assignment<b>Yess</b></span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <span class="nav__pill" aria-hidden="true"></span>
+      <a href="#services" data-nav>Services</a>
+      <a href="#how" data-nav>How it works</a>
+      <a href="#track" data-nav>Track order</a>
+      <a href="#faq" data-nav>FAQ</a>
+    </nav>
+    <a class="btn btn--red btn--sm nav__cta" href="#services" data-magnetic>Drop your work <span class="btn__arrow">→</span></a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__copy">
+        <p class="chip chip--live" data-reveal><span class="dot"></span><span>Assignment <em>helper</em></span></p>
+        <h1 class="hero__title" data-reveal style="--d:.08s">
+          Your assignments,<br />
+          <span class="hl">handled together.
+            <svg class="squiggle" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16 Q 40 4 76 14 T 148 14 T 220 12 T 296 10" /></svg>
+          </span>
+        </h1>
+        <p class="hero__sub" data-reveal style="--d:.16s">
+          Upload your draft, your brief and your class materials. Our helpers proofread it, check it against your brief,
+          and send you a clear <strong>feedback report</strong>. You pay <strong>only after</strong> you've seen the preview.
+        </p>
+        <div class="hero__ctas" data-reveal style="--d:.24s">
+          <a href="#services" class="btn btn--red btn--lg" data-magnetic>Drop your work <span class="btn__arrow">→</span></a>
+          <a href="#how" class="btn btn--ghost btn--lg" data-magnetic>How it works</a>
+        </div>
+        <ul class="hero__facts" data-reveal style="--d:.32s">
+          <li><b>$10</b><span>proofreading & feedback</span></li>
+          <li><b>$25</b><span>thesis & web/app help</span></li>
+          <li><b>$0</b><span>advance payment</span></li>
+        </ul>
+      </div>
+
+      <div class="hero__stage" data-reveal style="--d:.12s">
+        <div class="stage__ring" aria-hidden="true"></div>
+        <div class="stage__ring stage__ring--2" aria-hidden="true"></div>
+        <div class="bubble" id="heroBubble" aria-live="polite">Hi! I'm Pip 👋</div>
+        <div class="stage__pip" id="heroPip" data-pip="hello" data-follow></div>
+        <span class="orbit o1">✓ Grammar</span>
+        <span class="orbit o2">✓ Referencing</span>
+        <span class="orbit o3">✓ Structure</span>
+        <span class="orbit o4">✓ Brief match</span>
+        <div class="stage__shadow" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Grammar & spelling</span><i>✦</i><span>APA · Harvard · IEEE referencing</span><i>✦</i><span>Structure & flow</span><i>✦</i><span>Brief & rubric match</span><i>✦</i><span>Research guidance</span><i>✦</i><span>Code review & debugging</span><i>✦</i><span>WhatsApp updates</span><i>✦</i><span>No advance payment</span><i>✦</i>
+        <span>Grammar & spelling</span><i>✦</i><span>APA · Harvard · IEEE referencing</span><i>✦</i><span>Structure & flow</span><i>✦</i><span>Brief & rubric match</span><i>✦</i><span>Research guidance</span><i>✦</i><span>Code review & debugging</span><i>✦</i><span>WhatsApp updates</span><i>✦</i><span>No advance payment</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ SERVICES / DROP ZONES ============ -->
+    <section class="section" id="services">
+      <header class="section__head" data-reveal>
+        <p class="eyebrow">Drop your work</p>
+        <h2 class="section__title">Pick a helper. <span class="red">Drop your files.</span></h2>
+        <p class="section__lead">Three separate services, three separate queues. Fill in one card, and a helper will message you on WhatsApp to confirm.</p>
+      </header>
+
+      <div class="services">
+        <!-- 1. Proofreading (wide) -->
+        <article class="card card--wide spot" data-reveal>
+          <div class="card__info">
+            <div class="card__top">
+              <span class="card__pip" data-pip="thinking"></span>
+              <span class="sticker">$10</span>
+            </div>
+            <h3 class="card__title">Assignment proofreading & feedback</h3>
+            <p class="card__desc">All of your assignment proofreading done for just <b>10 dollars</b>. We read your draft against your brief and class materials, then tell you what's right and what to fix.</p>
+            <ul class="ticks">
+              <li>Grammar, spelling & academic tone</li>
+              <li>Referencing style check (APA, Harvard, IEEE…)</li>
+              <li>Structure, flow & word count</li>
+              <li>Does it answer the brief & rubric?</li>
+              <li>A written feedback report with suggestions</li>
+            </ul>
+          </div>
+          <form class="order" data-service="proofreading" novalidate>
+            <div class="drop" data-drop>
+              <input type="file" name="files" multiple accept=".pdf,.doc,.docx,.ppt,.pptx,.txt,.rtf,.odt,.zip,.png,.jpg,.jpeg" />
+              <div class="drop__plus" aria-hidden="true">+</div>
+              <p class="drop__title">Drop your assignment draft, brief & class materials</p>
+              <p class="drop__hint">or <u>browse files</u> · PDF, Word, PowerPoint, ZIP · up to 20 MB each</p>
+            </div>
+            <ul class="files" aria-live="polite"></ul>
+            <div class="row">
+              <label class="field">
+                <span>Your WhatsApp</span>
+                <span class="phone">
+                  <select name="whatsapp_country" aria-label="Country code"></select>
+                  <input name="whatsapp" type="tel" inputmode="tel" placeholder="1XXX-XXXXXX" autocomplete="tel-national" required />
+                </span>
+              </label>
+              <label class="field field--date">
+                <span>Deadline</span>
+                <input name="deadline" type="date" required />
+              </label>
+            </div>
+            <label class="field">
+              <span>Anything we should know? <em>(optional)</em></span>
+              <textarea name="notes" rows="2" maxlength="1000" placeholder="e.g. Harvard style, 2000 words, focus on the discussion section"></textarea>
+            </label>
+            <button class="btn btn--red btn--block submit" type="submit"><span class="submit__label">Submit for proofreading</span><span class="btn__arrow">→</span></button>
+          </form>
+        </article>
+
+        <!-- 2. Websites / apps -->
+        <article class="card spot" data-reveal style="--d:.08s">
+          <div class="card__top">
+            <span class="card__pip" data-pip="pointing"></span>
+            <span class="sticker sticker--ink">$25</span>
+          </div>
+          <h3 class="card__title">Academic websites & apps help</h3>
+          <p class="card__desc">Stuck on your academic website or app? For <b>25 dollars</b> a developer reviews your code, finds the bugs and shows you how to fix them.</p>
+          <ul class="ticks">
+            <li>Code review & debugging</li>
+            <li>Requirement-by-requirement checklist</li>
+            <li>Fix suggestions you can learn from</li>
+          </ul>
+          <form class="order" data-service="webapp" novalidate>
+            <div class="drop" data-drop>
+              <input type="file" name="files" multiple accept=".pdf,.doc,.docx,.txt,.zip,.png,.jpg,.jpeg,.md" />
+              <div class="drop__plus" aria-hidden="true">+</div>
+              <p class="drop__title">Drop your project brief, code (ZIP) & class materials</p>
+              <p class="drop__hint">or <u>browse files</u></p>
+            </div>
+            <ul class="files" aria-live="polite"></ul>
+            <label class="field">
+              <span>Your WhatsApp</span>
+              <span class="phone">
+                <select name="whatsapp_country" aria-label="Country code"></select>
+                <input name="whatsapp" type="tel" inputmode="tel" placeholder="1XXX-XXXXXX" required />
+              </span>
+            </label>
+            <label class="field field--date">
+              <span>Deadline</span>
+              <input name="deadline" type="date" required />
+            </label>
+            <button class="btn btn--ink btn--block submit" type="submit"><span class="submit__label">Submit project</span><span class="btn__arrow">→</span></button>
+          </form>
+        </article>
+
+        <!-- 3. Thesis -->
+        <article class="card spot" data-reveal style="--d:.16s">
+          <div class="card__top">
+            <span class="card__pip" data-pip="love"></span>
+            <span class="sticker sticker--ink">$25</span>
+          </div>
+          <h3 class="card__title">Thesis & research help</h3>
+          <p class="card__desc">All of your thesis help for just <b>25 dollars</b>. An experienced academic author guides your research and reviews your chapters.</p>
+          <ul class="ticks">
+            <li>Research direction & sources</li>
+            <li>Chapter-by-chapter feedback</li>
+            <li>Methodology & argument check</li>
+          </ul>
+          <form class="order" data-service="thesis" novalidate>
+            <div class="drop" data-drop>
+              <input type="file" name="files" multiple accept=".pdf,.doc,.docx,.ppt,.pptx,.txt,.rtf,.odt,.zip" />
+              <div class="drop__plus" aria-hidden="true">+</div>
+              <p class="drop__title">Drop your thesis brief, draft chapters & class materials</p>
+              <p class="drop__hint">or <u>browse files</u></p>
+            </div>
+            <ul class="files" aria-live="polite"></ul>
+            <label class="field">
+              <span>Your WhatsApp</span>
+              <span class="phone">
+                <select name="whatsapp_country" aria-label="Country code"></select>
+                <input name="whatsapp" type="tel" inputmode="tel" placeholder="1XXX-XXXXXX" required />
+              </span>
+            </label>
+            <label class="field field--date">
+              <span>Deadline</span>
+              <input name="deadline" type="date" required />
+            </label>
+            <button class="btn btn--ink btn--block submit" type="submit"><span class="submit__label">Submit thesis brief</span><span class="btn__arrow">→</span></button>
+          </form>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS / NOTICE ============ -->
+    <section class="how" id="how">
+      <div class="how__inner">
+        <header class="section__head section__head--light" data-reveal>
+          <p class="eyebrow eyebrow--light">✱ Notice</p>
+          <h2 class="section__title">We will <span class="red">never</span> ask for an advance payment.</h2>
+          <p class="section__lead">You see our work first. You pay only if you're happy with it.</p>
+        </header>
+
+        <ol class="timeline">
+          <span class="timeline__line" aria-hidden="true"><span class="timeline__fill"></span></span>
+          <li class="step" data-reveal>
+            <span class="step__num">01</span>
+            <div class="step__card tilt">
+              <span class="step__pip" data-pip="hello"></span>
+              <div><h3>Drop your brief</h3><p>Upload your draft, brief and class materials, add your WhatsApp and deadline, and tap submit.</p></div>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num">02</span>
+            <div class="step__card tilt">
+              <span class="step__pip" data-pip="pointing"></span>
+              <div><h3>We verify on WhatsApp</h3><p>Once your brief is submitted, a helper contacts you on WhatsApp to confirm the scope and deadline.</p></div>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num">03</span>
+            <div class="step__card tilt">
+              <span class="step__pip" data-pip="thinking"></span>
+              <div><h3>Your helper starts</h3><p>They proofread your work, check it against your brief and write up feedback and suggestions.</p></div>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num">04</span>
+            <div class="step__card tilt">
+              <span class="step__pip" data-pip="idle"></span>
+              <div><h3>See a preview</h3><p>When it's done, we show you a short preview of our work and the feedback report.</p></div>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num">05</span>
+            <div class="step__card tilt">
+              <span class="step__pip" data-pip="celebrate"></span>
+              <div><h3>Pay now & download</h3><p>Happy with it? Tap <b>“Pay now”</b>. Once payment is complete you can download the full report.</p></div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ TRACK ============ -->
+    <section class="section" id="track">
+      <div class="track card" data-reveal>
+        <div class="track__head">
+          <span class="track__pip" data-pip="pointing" id="trackPip"></span>
+          <div>
+            <p class="eyebrow">Track your order</p>
+            <h2 class="section__title section__title--sm">Where's my feedback?</h2>
+            <p class="muted">Enter the order code from your confirmation and the last 4 digits of your WhatsApp number.</p>
+          </div>
+        </div>
+        <form class="track__form" id="trackForm" novalidate>
+          <label class="field"><span>Order code</span><input name="code" placeholder="AY-7K2QXM" autocomplete="off" required /></label>
+          <label class="field"><span>WhatsApp last 4 digits</span><input name="last4" inputmode="numeric" maxlength="4" placeholder="1234" required /></label>
+          <button class="btn btn--red" type="submit" data-magnetic>Check status <span class="btn__arrow">→</span></button>
+        </form>
+        <div class="track__result" id="trackResult" hidden></div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <header class="section__head" data-reveal>
+        <p class="eyebrow">FAQ</p>
+        <h2 class="section__title">Questions? <span class="red">Pip's got you.</span></h2>
+      </header>
+      <div class="faq">
+        <details data-reveal><summary>Do you write my assignment for me?</summary>
+          <p>No. Pip is an assignment <em>helper</em>. You send your own draft, and we proofread it, check it against your brief, and send you feedback and suggestions. You decide what to change, and the work stays yours.</p></details>
+        <details data-reveal><summary>Is proofreading allowed by my university?</summary>
+          <p>Most universities allow proofreading and feedback, but rules differ. Check your institution's academic integrity or proofreading policy before you submit your work to us.</p></details>
+        <details data-reveal><summary>When and how do I pay?</summary>
+          <p>Only at the end. When your feedback report is ready, we share a preview. If you're happy, tap “Pay now” on your order page and download the full report once payment is complete.</p></details>
+        <details data-reveal><summary>What if I'm not happy with the preview?</summary>
+          <p>Then you don't pay. Tell your helper on WhatsApp what's missing and they can revise it, or you can just walk away.</p></details>
+        <details data-reveal><summary>What files can I upload?</summary>
+          <p>PDF, Word, PowerPoint, text, images and ZIP files, up to 20 MB each and 10 files per order. Include your brief or marking rubric so we can check your draft against it.</p></details>
+        <details data-reveal><summary>How fast will someone contact me?</summary>
+          <p>Usually within a few hours on WhatsApp. Make sure your number includes the right country code.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div>
+        <p class="footer__word">Assignment<b>Yess</b></p>
+        <p class="footer__tag">A little robot helper: your assignments, handled together.</p>
+      </div>
+      <span class="footer__pip" data-pip="sleeping"></span>
+    </div>
+    <div class="footer__bottom">
+      <nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#track">Track order</a><a href="#faq">FAQ</a></nav>
+      <p>© <span id="year"></span> AssignmentYess · Proofreading, feedback & research help.</p>
+    </div>
+  </footer>
+
+  <!-- floating buddy -->
+  <button class="buddy" id="buddy" aria-label="Get a tip from Pip">
+    <span class="buddy__bubble" id="buddyBubble">Need a tip? Tap me!</span>
+    <span class="buddy__pip" data-pip="hello"></span>
+  </button>
+
+  <!-- toasts + modal + confetti -->
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <dialog class="modal" id="modal">
+    <div class="modal__pip" id="modalPip"></div>
+    <h3 class="modal__title" id="modalTitle">Done!</h3>
+    <p class="modal__msg" id="modalMsg"></p>
+    <div class="modal__code" id="modalCodeWrap"><span>Your order code</span><b id="modalCode">AY-XXXXXX</b><button class="copy" id="copyCode" type="button">Copy</button></div>
+    <ol class="modal__next">
+      <li><b>Wait</b> for a WhatsApp message from your helper</li>
+      <li><b>Review</b> the preview of your feedback report</li>
+      <li><b>Pay now</b> only if you're happy, then download</li>
+    </ol>
+    <div class="modal__actions">
+      <a class="btn btn--ghost" href="#track" id="modalTrack">Track order</a>
+      <button class="btn btn--red" id="modalClose" type="button">Yess! 🎉</button>
+    </div>
+  </dialog>
+  <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+  <script src="js/config.js"></script>
+  <script src="js/pip.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
